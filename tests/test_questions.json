@@ -1,0 +1,37 @@
+[
+  {
+    "question": "什么是正当防卫？",
+    "expected_articles": ["20"],
+    "expected_answer_keywords": ["不法侵害", "防卫", "刑事责任"]
+  },
+  {
+    "question": "盗窃罪的量刑标准是什么？",
+    "expected_articles": ["264"],
+    "expected_answer_keywords": ["数额较大", "三年以下", "并处罚金"]
+  },
+  {
+    "question": "死刑适用于哪些犯罪？",
+    "expected_articles": ["48"],
+    "expected_answer_keywords": ["罪行极其严重", "立即执行", "缓期执行"]
+  },
+  {
+    "question": "醉酒的人犯罪要负刑事责任吗？",
+    "expected_articles": ["18"],
+    "expected_answer_keywords": ["醉酒的人犯罪", "应当负刑事责任"]
+  },
+  {
+    "question": "教唆他人犯罪如何处理？",
+    "expected_articles": ["29"],
+    "expected_answer_keywords": ["按照", "共同犯罪", "作用处罚"]
+  },
+  {
+    "question": "什么是贪污罪？",
+    "expected_articles": ["382", "383"],
+    "expected_answer_keywords": ["国家工作人员", "职务", "公共财物"]
+  },
+  {
+    "question": "故意杀人罪怎么判？",
+    "expected_articles": ["232"],
+    "expected_answer_keywords": ["死刑", "无期徒刑", "十年以上"]
+  }
+]
